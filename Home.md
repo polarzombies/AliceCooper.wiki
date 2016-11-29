@@ -4,4 +4,4 @@ This program creates text file with lists of the songs that were played each nig
 
 Please note:
 Due to the person who created these lists, some of the songs have uncommon versions listed or the name of bands
-may be spelled wrong. This sometimes results in the website list above from being able to add some songs to a playlist and thus requires the user to manually modify these specific entries.
+may be spelled wrong. This sometimes results in the website listed above from being able to add some songs to a playlist and thus requires the user to manually modify these specific entries.
